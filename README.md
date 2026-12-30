@@ -90,6 +90,20 @@ Built a Cisco Packet Tracer network with IT, HR, and Guest VLANs, DHCP, inter-VL
 
 [View project, screenshots, and Packet Tracer file](https://github.com/nahome145/packet-tracer-small-business-network)
 
+
+---
+
+## ✅ [IT Help Desk & System Administration Lab](https://github.com/nahome145/it-helpdesk-simulation-lab)
+
+Completed six simulated enterprise IT support incidents involving Active Directory account lockouts, DNS troubleshooting, disk storage management, print server troubleshooting, Microsoft Intune device management, and Exchange Online mailbox administration.
+
+**Skills:** PowerShell, Active Directory, DNS, Microsoft Intune, Microsoft Entra ID, Exchange Online, incident management, ticket documentation
+
+[View the complete project →](https://github.com/nahome145/it-helpdesk-simulation-lab)
+
+---
+
+
 ## 🚧 Upcoming Projects
 
 - Detection Engineering (Sigma Rules)
